@@ -1,0 +1,4 @@
+name = "BZW"
+grammar = "bzw"
+path_suffixes = ["bzw"]
+line_comments = ["# "]

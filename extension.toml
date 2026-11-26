@@ -8,4 +8,4 @@ repository = "https://github.com/TheGiraffe3/zed-bzw-highlighter"
 
 [grammars.bzw]
 repository = "https://github.com/TheGiraffe3/tree-sitter-bzw-grammar"
-commit = "f4dd1952d2c2cfcbc7942753b789909db892f3df"
+commit = "2fdd33c0c520993dd6fe0df4713fc62d6a95fa22"
